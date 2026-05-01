@@ -520,7 +520,7 @@ async function closeModal() {
  {#if isContainerVisible}
  <div class="transparentContainer">
   <div> <img class="transparentContainerLogo animate-in" src="/assets/bell.png" alt="logo"/> </div>
-  <p class="transparentContainerText animate-in"> Review Your Monthly Bill</p>
+  <p class="transparentContainerText animate-in"> Listen to Your Voicemail</p>
 
   <button class="transparentContainerButton animate-in" on:click={closeTransparentContainer}> Login Email </button>
  </div>
